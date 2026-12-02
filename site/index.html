@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPDA Season Sweepstakes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>NPDA Season Sweepstakes</h1>
+    <div class="sub">
+      <label>Season <select id="season"></select></label>
+      <span id="asof"></span>
+    </div>
+  </div>
+</header>
+<nav class="wrap" id="tabs" role="tablist">
+  <button role="tab" data-view="overall" aria-selected="true">Overall</button>
+  <button role="tab" data-view="Open">Open</button>
+  <button role="tab" data-view="Junior">Junior</button>
+  <button role="tab" data-view="Novice">Novice</button>
+  <button role="tab" data-view="tournaments">Tournaments</button>
+  <button role="tab" data-view="rules">How points work</button>
+</nav>
+<main class="wrap" id="main" aria-live="polite"></main>
+<footer class="wrap">
+  Calculated under NPDA Bylaws Article III (November 2024). Results are unofficial until confirmed by the
+  Executive Secretary. Errors must be reported no later than fourteen days before the NPDA Championship
+  Tournament (III.K).
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

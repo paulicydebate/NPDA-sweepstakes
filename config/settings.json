@@ -1,0 +1,18 @@
+{
+  "_doc": "Every point the NPDA Bylaws (Nov 2024) leave open. See docs/DECISIONS.md. Change a value and re-run build.py.",
+  "prelim_bye": "win",
+  "prelim_rounding": "half_up",
+  "one_point_floor": "all_below_one",
+  "double_win": "win_both",
+  "forfeit": "loss",
+  "overall_best_teams_scope": "across_divisions",
+  "teams_counted_per_tournament": 4,
+  "tournaments_counted": 4,
+  "elim_win_points": 2,
+  "prelim_multiplier": 5,
+  "min_teams": 6,
+  "min_schools": 3,
+  "min_prelims": 4,
+  "bye_counts_as_debated_for_field": false,
+  "hybrid_share": 0.5
+}
