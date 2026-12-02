@@ -330,6 +330,207 @@
     "rank": 2
    },
    {
+    "school": "University of California San Diego",
+    "total": 67.25,
+    "tiebreak": 21.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 34.25,
+      "tiebreak": 19.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 9.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Gavin Claprood & Jackson Evans",
+        "points": 9.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Brooke Warren & Clarisa Mutia",
+        "points": 7.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Ian Nakabayashi & Vaughn Ball",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Eliz Karabulut & Jaden Yoon & Lewis Le",
+        "points": 6.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Christopher Cappello & Melania Stadnik Djuga",
+        "points": 5.75,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 4.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Chaeryn Chung & Sam Pirasteh",
+        "points": 3.75,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 3.75,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Abhinav Krishna & Shaurya Kadiyala",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Akshar Sinha & Julius Dawoodtabar",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Samantha Baldus & Trisha Sharma",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Isabelle Leber & Levi Chyorny",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Anthony Nguyen & Samuel Chu",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Jessica Tsai & Olivia Buhler",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Natalie Wieder & Sana Presswala",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Deeya Mulchandani & Oliver Iwanczyk",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "I70 Lane - 2026",
+      "points": 19.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Jaden Yoon & Lewis Le",
+        "points": 6.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Abhinav Krishna & Shaurya Kadiyala",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 3.0,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 2.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "I70 Hunsaker - 2026",
+      "points": 14.0,
+      "tiebreak": 2.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 2.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 3
+   },
+   {
     "school": "Whitman College",
     "total": 63.0,
     "tiebreak": 3.0,
@@ -526,7 +727,7 @@
       "counted": false
      }
     ],
-    "rank": 3
+    "rank": 4
    },
    {
     "school": "Diablo Valley College",
@@ -669,7 +870,7 @@
       "counted": true
      }
     ],
-    "rank": 4
+    "rank": 5
    },
    {
     "school": "El Camino College",
@@ -814,7 +1015,160 @@
       "counted": true
      }
     ],
-    "rank": 5
+    "rank": 6
+   },
+   {
+    "school": "University of California, Santa Barbara",
+    "total": 56.5,
+    "tiebreak": 16.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 28.25,
+      "tiebreak": 15.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 9.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Ethan Lee & Katie Daniher",
+        "points": 9.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jaden Nakamura & Roman Galardi",
+        "points": 6.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jasmine Wang & Ryan Panzer",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Edilson Mendez & Reva Drewek",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Hayden Fong & William Carmona",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Isabella Le & Maya Horton",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Crossman - 2026",
+      "points": 15.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Ethan Lee & Katie Daniher",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Hudson Palmer & Jaden Nakamura",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Hayden Fong & William Carmona",
+        "points": 1.0,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Bellaluna Nahab & Keyo Vue",
+        "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 13.25,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Evan Carter & Isabella Le",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Hudson Palmer & Jasmine Wang",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 7
    },
    {
     "school": "UC Berkeley",
@@ -941,71 +1295,218 @@
       "counted": false
      }
     ],
-    "rank": 6
+    "rank": 8
    },
    {
-    "school": "University of California, Santa Barbara",
-    "total": 43.25,
-    "tiebreak": 15.0,
+    "school": "Point Loma Nazarene University",
+    "total": 46.0,
+    "tiebreak": 16.0,
     "tournaments_attended": 2,
     "tournaments": [
      {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 28.25,
-      "tiebreak": 15.0,
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 23.75,
+      "tiebreak": 8.0,
       "teams": [
        {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 9.0,
+        "division": "Junior",
+        "team": "Hope Lomelino & Lexi simmons",
+        "points": 9.75,
         "counted": true
        },
        {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 9.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Jaden Nakamura & Roman Galardi",
+        "division": "Junior",
+        "team": "Elizabeth Vestnys & Malana Moore",
         "points": 6.5,
         "counted": true
        },
        {
         "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "team": "Alexa Alcantar & Katie Bushelman",
         "points": 3.75,
         "counted": true
        },
        {
+        "division": "Junior",
+        "team": "Katherine Higgins & Noah Russell",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Japheth Russell & Teagen Heise",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Carly Sobel & Erynn Sanchez",
+        "points": 2.5,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 22.25,
+      "tiebreak": 8.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Eli Durepo & Jjonah Swardstrom",
+        "points": 7.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Japheth Russell & Teagen Heise",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Lily Brewer & Megan Kilburg",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Elizabeth Vestnys & Malana Moore",
+        "points": 2.5,
+        "counted": true
+       },
+       {
         "division": "Open",
-        "team": "Jasmine Wang & Ryan Panzer",
-        "points": 2.5,
+        "team": "Alexa Alcantar & Katie Bushelman",
+        "points": 1.25,
         "counted": false
        },
        {
-        "division": "Novice",
-        "team": "Edilson Mendez & Reva Drewek",
-        "points": 2.5,
+        "division": "Open",
+        "team": "Anna Reed & Isaiah Hill",
+        "points": 1.25,
         "counted": false
        },
        {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 2.5,
+        "division": "Open",
+        "team": "Gisselle Martin & Jordan Horey",
+        "points": 1.25,
         "counted": false
        },
        {
-        "division": "Junior",
-        "team": "Hayden Fong & William Carmona",
+        "division": "Open",
+        "team": "Katherine Higgins & Noah Russell",
         "points": 1.25,
         "counted": false
        },
        {
         "division": "Junior",
-        "team": "Isabella Le & Maya Horton",
+        "team": "Carly Sobel & Erynn Sanchez",
         "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Hope Lomelino & Lexi simmons",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Gracie Nevarez & Wesley Kerns",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Hailey Snyder & Karim Caldwell",
+        "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 9
+   },
+   {
+    "school": "Concordia University Irvine",
+    "total": 38.5,
+    "tiebreak": 6.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Paul Winters - 2026",
+      "points": 16.0,
+      "tiebreak": 5.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Carson Voss & Jonathan Cook",
+        "points": 10.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Daniel Boyle & Hudson Winchel",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Elliot DiMartino & Riley Tom",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Derek Cevallos & Lindsay Miller",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Cassidy Son & Sophia Costa",
+        "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 12.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Daniel Boyle & Hudson Winchel",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Benjamin Zapf & Jonathan Cook",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Cassidy Son & Sophia Costa",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Elliot DiMartino & Riley Tom",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Derek Cevallos & Lindsay Miller",
+        "points": 2.5,
         "counted": false
        }
       ],
@@ -1013,135 +1514,256 @@
      },
      {
       "tournament": "Crossman - 2026",
-      "points": 15.0,
-      "tiebreak": 0.0,
+      "points": 10.0,
+      "tiebreak": 1.0,
       "teams": [
        {
         "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
+        "team": "Cassidy Son & Sophia Costa",
         "points": 7.0,
         "counted": true
        },
        {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 3.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 3.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Hudson Palmer & Jaden Nakamura",
+        "division": "Novice",
+        "team": "Alicia Lopez & Carson Voss",
         "points": 2.0,
         "counted": true
        },
        {
         "division": "Open",
-        "team": "Hayden Fong & William Carmona",
+        "team": "Derek Cevallos & Lindsay Miller",
         "points": 1.0,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Bellaluna Nahab & Keyo Vue",
-        "points": 1.0,
-        "counted": false
+        "counted": true
        }
       ],
       "counted": true
      }
     ],
-    "rank": 7
+    "rank": 10
    },
    {
-    "school": "University of California San Diego",
-    "total": 33.0,
-    "tiebreak": 2.0,
+    "school": "San Diego State University",
+    "total": 35.0,
+    "tiebreak": 13.0,
     "tournaments_attended": 2,
     "tournaments": [
      {
-      "tournament": "I70 Lane - 2026",
-      "points": 19.0,
-      "tiebreak": 0.0,
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 20.5,
+      "tiebreak": 12.0,
       "teams": [
        {
-        "division": "Open",
-        "team": "Jaden Yoon & Lewis Le",
-        "points": 6.0,
+        "division": "Novice",
+        "team": "Evan Rothman & Leo Aliaga",
+        "points": 5.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Lillian Zehnder & Morgan Cooper",
+        "points": 5.75,
         "counted": true
        },
        {
         "division": "Open",
-        "team": "Giana Ferrero & Joy Yomogida",
-        "points": 5.0,
+        "team": "Benny Lindall & Kailey Sabo",
+        "points": 4.5,
         "counted": true
        },
        {
-        "division": "Open",
-        "team": "Jacob Blair & Naman Narla",
-        "points": 5.0,
+        "division": "Novice",
+        "team": "Gabe Baluyot & Rex Franus",
+        "points": 4.5,
         "counted": true
        },
        {
-        "division": "Open",
-        "team": "Abhinav Krishna & Shaurya Kadiyala",
-        "points": 3.0,
-        "counted": true
+        "division": "Junior",
+        "team": "Heidi Fleige & Luna Molina",
+        "points": 3.75,
+        "counted": false
        },
        {
-        "division": "Open",
-        "team": "Carter Shea & Rohan Krishna",
-        "points": 3.0,
+        "division": "Junior",
+        "team": "Ian Papworth & Zoe Wagner",
+        "points": 3.75,
         "counted": false
        },
        {
         "division": "Open",
-        "team": "Aria Kumar & Jessie Weiser",
-        "points": 2.0,
+        "team": "Audrey Fleige & Spencer Simon",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Delaney Carroll & Paige Bamford",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Esteban Munoz & Prashast Singh",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Layla Shukla-Degen & Naz Shafie",
+        "points": 1.25,
         "counted": false
        }
       ],
       "counted": true
      },
      {
-      "tournament": "I70 Hunsaker - 2026",
-      "points": 14.0,
-      "tiebreak": 2.0,
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 14.5,
+      "tiebreak": 1.0,
       "teams": [
        {
-        "division": "Open",
-        "team": "Carter Shea & Rohan Krishna",
-        "points": 5.0,
+        "division": "Junior",
+        "team": "Kriston Qualls & Lucy Pierdant Coro",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Esteban Munoz & Logan Palmer",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Gabe Baluyot & Rex Franus",
+        "points": 3.75,
         "counted": true
        },
        {
         "division": "Open",
-        "team": "Jacob Blair & Naman Narla",
-        "points": 5.0,
+        "team": "Audrey Fleige & Spencer Simon",
+        "points": 2.5,
         "counted": true
        },
        {
         "division": "Open",
-        "team": "Aria Kumar & Jessie Weiser",
-        "points": 2.0,
-        "counted": true
+        "team": "Kailey Sabo & Luna Molina",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Evan Rothman & Leo Aliaga",
+        "points": 2.5,
+        "counted": false
        },
        {
         "division": "Open",
-        "team": "Giana Ferrero & Joy Yomogida",
-        "points": 2.0,
-        "counted": true
+        "team": "Benny Lindall & Lilie Kamakele",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Jack Krepps & Zoe Wagner",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Michael Rempel & Prashast Singh",
+        "points": 1.0,
+        "counted": false
        }
       ],
       "counted": true
      }
     ],
-    "rank": 8
+    "rank": 11
+   },
+   {
+    "school": "San Diego Mesa College",
+    "total": 31.0,
+    "tiebreak": 6.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 17.75,
+      "tiebreak": 5.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Ethan Bennett & Ethan Tucker",
+        "points": 7.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Arsenii Kovbasiuk & Jiayu Wang",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Noah Dunbar & Tvisha Bhardwaj",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Akacia White & Vihaan Bhardwaj",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Joshua Lewis & Sharada Darbhamulla",
+        "points": 2.5,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 13.25,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Ethan Bennett & Ethan Tucker",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Jiayu Wang & Noah Dunbar",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Jensen Escobar & Sharada Darbhamulla",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Arsenii Kovbasiuk & Talor Gittin",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Akacia White & Joshua Lewis",
+        "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 12
    },
    {
     "school": "University of Texas at Tyler",
@@ -1260,80 +1882,7 @@
       "counted": true
      }
     ],
-    "rank": 9
-   },
-   {
-    "school": "Concordia University Irvine",
-    "total": 26.0,
-    "tiebreak": 6.0,
-    "tournaments_attended": 2,
-    "tournaments": [
-     {
-      "tournament": "Paul Winters - 2026",
-      "points": 16.0,
-      "tiebreak": 5.0,
-      "teams": [
-       {
-        "division": "Junior",
-        "team": "Carson Voss & Jonathan Cook",
-        "points": 10.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Daniel Boyle & Hudson Winchel",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Elliot DiMartino & Riley Tom",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Derek Cevallos & Lindsay Miller",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Cassidy Son & Sophia Costa",
-        "points": 1.0,
-        "counted": false
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "Crossman - 2026",
-      "points": 10.0,
-      "tiebreak": 1.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Cassidy Son & Sophia Costa",
-        "points": 7.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Alicia Lopez & Carson Voss",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Derek Cevallos & Lindsay Miller",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 10
+    "rank": 13
    },
    {
     "school": "Irvine Valley College",
@@ -1404,7 +1953,7 @@
       "counted": true
      }
     ],
-    "rank": 11
+    "rank": 14
    },
    {
     "school": "Chapman University",
@@ -1445,173 +1994,7 @@
       "counted": true
      }
     ],
-    "rank": 12
-   },
-   {
-    "school": "Point Loma Nazarene University",
-    "total": 22.25,
-    "tiebreak": 8.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 22.25,
-      "tiebreak": 8.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Eli Durepo & Jjonah Swardstrom",
-        "points": 7.75,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Japheth Russell & Teagen Heise",
-        "points": 7.0,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Lily Brewer & Megan Kilburg",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Elizabeth Vestnys & Malana Moore",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Alexa Alcantar & Katie Bushelman",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Anna Reed & Isaiah Hill",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Gisselle Martin & Jordan Horey",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Katherine Higgins & Noah Russell",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Carly Sobel & Erynn Sanchez",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Hope Lomelino & Lexi simmons",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Gracie Nevarez & Wesley Kerns",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Hailey Snyder & Karim Caldwell",
-        "points": 1.0,
-        "counted": false
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 13
-   },
-   {
-    "school": "San Diego State University",
-    "total": 20.5,
-    "tiebreak": 12.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 20.5,
-      "tiebreak": 12.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Evan Rothman & Leo Aliaga",
-        "points": 5.75,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Lillian Zehnder & Morgan Cooper",
-        "points": 5.75,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Benny Lindall & Kailey Sabo",
-        "points": 4.5,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Gabe Baluyot & Rex Franus",
-        "points": 4.5,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Heidi Fleige & Luna Molina",
-        "points": 3.75,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Ian Papworth & Zoe Wagner",
-        "points": 3.75,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Audrey Fleige & Spencer Simon",
-        "points": 2.5,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Delaney Carroll & Paige Bamford",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Esteban Munoz & Prashast Singh",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Layla Shukla-Degen & Naz Shafie",
-        "points": 1.25,
-        "counted": false
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 14
+    "rank": 15
    },
    {
     "school": "University of Oregon",
@@ -1693,53 +2076,6 @@
         "team": "Joey Leatham & Owen Dye",
         "points": 1.0,
         "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 15
-   },
-   {
-    "school": "San Diego Mesa College",
-    "total": 17.75,
-    "tiebreak": 5.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 17.75,
-      "tiebreak": 5.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Ethan Bennett & Ethan Tucker",
-        "points": 7.75,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Arsenii Kovbasiuk & Jiayu Wang",
-        "points": 3.75,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Noah Dunbar & Tvisha Bhardwaj",
-        "points": 3.75,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Akacia White & Vihaan Bhardwaj",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Joshua Lewis & Sharada Darbhamulla",
-        "points": 2.5,
-        "counted": false
        }
       ],
       "counted": true
@@ -2093,6 +2429,55 @@
     "rank": 21
    },
    {
+    "school": "Los Angeles Valley College",
+    "total": 9.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Crossman - 2026",
+      "points": 6.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Mafalda Pinto Cavin & River Good",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Daphne Marin & Malaika Shah",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 3.75,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Mafalda Pinto Cavin & River Good",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Daphne Marin & Malaika Shah",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 22
+   },
+   {
     "school": "Mercer University",
     "total": 8.0,
     "tiebreak": 0.0,
@@ -2131,7 +2516,7 @@
       "counted": true
      }
     ],
-    "rank": 22
+    "rank": 23
    },
    {
     "school": "UC Davis",
@@ -2174,35 +2559,6 @@
       "counted": true
      }
     ],
-    "rank": 23
-   },
-   {
-    "school": "Los Angeles Valley College",
-    "total": 6.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Crossman - 2026",
-      "points": 6.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Mafalda Pinto Cavin & River Good",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Daphne Marin & Malaika Shah",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
     "rank": 24
    },
    {
@@ -2226,7 +2582,7 @@
       "counted": true
      }
     ],
-    "rank": 24
+    "rank": 25
    },
    {
     "school": "Solano Community College",
@@ -2376,6 +2732,35 @@
     "rank": 30
    },
    {
+    "school": "Mt. San Jacinto College",
+    "total": 3.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 3.75,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Christopher Vasquez & Noah Thornton",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Dani Martinez & James Johnson",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 31
+   },
+   {
     "school": "Clovis Community College",
     "total": 3.0,
     "tiebreak": 0.0,
@@ -2402,7 +2787,7 @@
       "counted": true
      }
     ],
-    "rank": 31
+    "rank": 32
    },
    {
     "school": "City College of San Francisco",
@@ -2425,7 +2810,7 @@
       "counted": true
      }
     ],
-    "rank": 32
+    "rank": 33
    },
    {
     "school": "Foothill College",
@@ -2454,7 +2839,7 @@
       "counted": true
      }
     ],
-    "rank": 32
+    "rank": 33
    },
    {
     "school": "Northwest College",
@@ -2483,7 +2868,7 @@
       "counted": true
      }
     ],
-    "rank": 34
+    "rank": 35
    },
    {
     "school": "San Francisco State University",
@@ -2506,7 +2891,7 @@
       "counted": true
      }
     ],
-    "rank": 35
+    "rank": 36
    },
    {
     "school": "University of Tulsa",
@@ -2529,7 +2914,7 @@
       "counted": true
      }
     ],
-    "rank": 35
+    "rank": 36
    }
   ],
   "Open": [
@@ -3033,6 +3418,153 @@
     "rank": 3
    },
    {
+    "school": "University of California San Diego",
+    "total": 57.5,
+    "tiebreak": 1.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 24.5,
+      "tiebreak": 9.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 9.75,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Eliz Karabulut & Jaden Yoon & Lewis Le",
+        "points": 6.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Chaeryn Chung & Sam Pirasteh",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 3.75,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Abhinav Krishna & Shaurya Kadiyala",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Akshar Sinha & Julius Dawoodtabar",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Samantha Baldus & Trisha Sharma",
+        "points": 2.5,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "I70 Lane - 2026",
+      "points": 19.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Jaden Yoon & Lewis Le",
+        "points": 6.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Abhinav Krishna & Shaurya Kadiyala",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 3.0,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 2.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "I70 Hunsaker - 2026",
+      "points": 14.0,
+      "tiebreak": 2.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Carter Shea & Rohan Krishna",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jacob Blair & Naman Narla",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Aria Kumar & Jessie Weiser",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Giana Ferrero & Joy Yomogida",
+        "points": 2.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 4
+   },
+   {
     "school": "UC Berkeley",
     "total": 52.5,
     "tiebreak": 2.0,
@@ -3151,13 +3683,13 @@
       "counted": false
      }
     ],
-    "rank": 4
+    "rank": 5
    },
    {
     "school": "University of California, Santa Barbara",
-    "total": 43.25,
+    "total": 49.0,
     "tiebreak": 1.0,
-    "tournaments_attended": 2,
+    "tournaments_attended": 3,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -3240,9 +3772,29 @@
        }
       ],
       "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 5.75,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
      }
     ],
-    "rank": 5
+    "rank": 6
    },
    {
     "school": "Diablo Valley College",
@@ -3330,91 +3882,6 @@
        {
         "division": "Open",
         "team": "Frank Quintanilla & Garret Slody",
-        "points": 2.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 6
-   },
-   {
-    "school": "University of California San Diego",
-    "total": 33.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 2,
-    "tournaments": [
-     {
-      "tournament": "I70 Lane - 2026",
-      "points": 19.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Jaden Yoon & Lewis Le",
-        "points": 6.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Giana Ferrero & Joy Yomogida",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Jacob Blair & Naman Narla",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Abhinav Krishna & Shaurya Kadiyala",
-        "points": 3.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Carter Shea & Rohan Krishna",
-        "points": 3.0,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Aria Kumar & Jessie Weiser",
-        "points": 2.0,
-        "counted": false
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "I70 Hunsaker - 2026",
-      "points": 14.0,
-      "tiebreak": 2.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Carter Shea & Rohan Krishna",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Jacob Blair & Naman Narla",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Aria Kumar & Jessie Weiser",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Giana Ferrero & Joy Yomogida",
         "points": 2.0,
         "counted": true
        }
@@ -3538,6 +4005,93 @@
     "rank": 8
    },
    {
+    "school": "Concordia University Irvine",
+    "total": 25.5,
+    "tiebreak": 0.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 12.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Daniel Boyle & Hudson Winchel",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Benjamin Zapf & Jonathan Cook",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Cassidy Son & Sophia Costa",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Elliot DiMartino & Riley Tom",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Crossman - 2026",
+      "points": 8.0,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Cassidy Son & Sophia Costa",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Derek Cevallos & Lindsay Miller",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Paul Winters - 2026",
+      "points": 5.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Daniel Boyle & Hudson Winchel",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Elliot DiMartino & Riley Tom",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Cassidy Son & Sophia Costa",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 9
+   },
+   {
     "school": "El Camino College",
     "total": 19.25,
     "tiebreak": 0.0,
@@ -3590,7 +4144,7 @@
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 10
    },
    {
     "school": "McKendree University",
@@ -3673,7 +4227,68 @@
       "counted": true
      }
     ],
-    "rank": 10
+    "rank": 11
+   },
+   {
+    "school": "San Diego State University",
+    "total": 14.5,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 7.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Audrey Fleige & Spencer Simon",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Kailey Sabo & Luna Molina",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Benny Lindall & Lilie Kamakele",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jack Krepps & Zoe Wagner",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 7.0,
+      "tiebreak": 3.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Benny Lindall & Kailey Sabo",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Audrey Fleige & Spencer Simon",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 12
    },
    {
     "school": "Cerritos College",
@@ -3734,62 +4349,7 @@
       "counted": true
      }
     ],
-    "rank": 11
-   },
-   {
-    "school": "Concordia University Irvine",
-    "total": 13.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 2,
-    "tournaments": [
-     {
-      "tournament": "Crossman - 2026",
-      "points": 8.0,
-      "tiebreak": 1.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Cassidy Son & Sophia Costa",
-        "points": 7.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Derek Cevallos & Lindsay Miller",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "Paul Winters - 2026",
-      "points": 5.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Daniel Boyle & Hudson Winchel",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Elliot DiMartino & Riley Tom",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Cassidy Son & Sophia Costa",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 12
+    "rank": 13
    },
    {
     "school": "Irvine Valley College",
@@ -3830,7 +4390,62 @@
       "counted": true
      }
     ],
-    "rank": 13
+    "rank": 14
+   },
+   {
+    "school": "Point Loma Nazarene University",
+    "total": 8.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 5.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alexa Alcantar & Katie Bushelman",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Anna Reed & Isaiah Hill",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Gisselle Martin & Jordan Horey",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Katherine Higgins & Noah Russell",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 3.75,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alexa Alcantar & Katie Bushelman",
+        "points": 3.75,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 15
    },
    {
     "school": "San Joaquin Delta College",
@@ -3893,7 +4508,7 @@
       "counted": true
      }
     ],
-    "rank": 14
+    "rank": 16
    },
    {
     "school": "Mercer University",
@@ -3934,7 +4549,7 @@
       "counted": true
      }
     ],
-    "rank": 15
+    "rank": 17
    },
    {
     "school": "Rio Hondo College",
@@ -3983,36 +4598,7 @@
       "counted": true
      }
     ],
-    "rank": 16
-   },
-   {
-    "school": "San Diego State University",
-    "total": 7.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 7.0,
-      "tiebreak": 3.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Benny Lindall & Kailey Sabo",
-        "points": 4.5,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Audrey Fleige & Spencer Simon",
-        "points": 2.5,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 17
+    "rank": 18
    },
    {
     "school": "Chapman University",
@@ -4035,7 +4621,7 @@
       "counted": true
      }
     ],
-    "rank": 18
+    "rank": 19
    },
    {
     "school": "Moorpark College",
@@ -4058,48 +4644,7 @@
       "counted": true
      }
     ],
-    "rank": 19
-   },
-   {
-    "school": "Point Loma Nazarene University",
-    "total": 5.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 5.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alexa Alcantar & Katie Bushelman",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Anna Reed & Isaiah Hill",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Gisselle Martin & Jordan Horey",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Katherine Higgins & Noah Russell",
-        "points": 1.25,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 19
+    "rank": 20
    },
    {
     "school": "University of Oregon",
@@ -4162,7 +4707,7 @@
       "counted": true
      }
     ],
-    "rank": 19
+    "rank": 20
    },
    {
     "school": "Saint Mary's College",
@@ -4194,6 +4739,43 @@
     "rank": 22
    },
    {
+    "school": "San Diego Mesa College",
+    "total": 3.5,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Akacia White & Vihaan Bhardwaj",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 1.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Akacia White & Joshua Lewis",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 22
+   },
+   {
     "school": "Santiago Canyon College",
     "total": 3.0,
     "tiebreak": 0.0,
@@ -4208,29 +4790,6 @@
         "division": "Open",
         "team": "Vincent Tran & William Ward",
         "points": 3.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 23
-   },
-   {
-    "school": "San Diego Mesa College",
-    "total": 2.5,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 2.5,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Akacia White & Vihaan Bhardwaj",
-        "points": 2.5,
         "counted": true
        }
       ],
@@ -4267,6 +4826,29 @@
      }
     ],
     "rank": 25
+   },
+   {
+    "school": "Mt. San Jacinto College",
+    "total": 1.25,
+    "tiebreak": 0.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 1.25,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Dani Martinez & James Johnson",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 26
    },
    {
     "school": "UC Davis",
@@ -4312,7 +4894,7 @@
       "counted": true
      }
     ],
-    "rank": 27
+    "rank": 28
    },
    {
     "school": "University of Tulsa",
@@ -4335,10 +4917,89 @@
       "counted": true
      }
     ],
-    "rank": 27
+    "rank": 28
    }
   ],
   "Junior": [
+   {
+    "school": "Point Loma Nazarene University",
+    "total": 38.25,
+    "tiebreak": 1.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 22.5,
+      "tiebreak": 8.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Hope Lomelino & Lexi simmons",
+        "points": 9.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Elizabeth Vestnys & Malana Moore",
+        "points": 6.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Katherine Higgins & Noah Russell",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Japheth Russell & Teagen Heise",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 15.75,
+      "tiebreak": 3.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Japheth Russell & Teagen Heise",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Lily Brewer & Megan Kilburg",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Elizabeth Vestnys & Malana Moore",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Carly Sobel & Erynn Sanchez",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Hope Lomelino & Lexi simmons",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 1
+   },
    {
     "school": "El Camino College",
     "total": 16.75,
@@ -4372,7 +5033,7 @@
       "counted": true
      }
     ],
-    "rank": 1
+    "rank": 2
    },
    {
     "school": "University of Oregon",
@@ -4408,53 +5069,6 @@
         "team": "JJ Somsuk & Jono Magnuson",
         "points": 2.0,
         "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 2
-   },
-   {
-    "school": "Point Loma Nazarene University",
-    "total": 15.75,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 15.75,
-      "tiebreak": 3.0,
-      "teams": [
-       {
-        "division": "Junior",
-        "team": "Japheth Russell & Teagen Heise",
-        "points": 7.0,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Lily Brewer & Megan Kilburg",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Elizabeth Vestnys & Malana Moore",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Carly Sobel & Erynn Sanchez",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Hope Lomelino & Lexi simmons",
-        "points": 1.25,
-        "counted": false
        }
       ],
       "counted": true
@@ -4511,9 +5125,9 @@
    },
    {
     "school": "Concordia University Irvine",
-    "total": 12.0,
+    "total": 14.5,
     "tiebreak": 1.0,
-    "tournaments_attended": 1,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Paul Winters - 2026",
@@ -4534,15 +5148,29 @@
        }
       ],
       "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Derek Cevallos & Lindsay Miller",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
      }
     ],
     "rank": 5
    },
    {
     "school": "San Diego State University",
-    "total": 7.5,
+    "total": 12.0,
     "tiebreak": 0.0,
-    "tournaments_attended": 1,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -4563,9 +5191,113 @@
        }
       ],
       "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 4.5,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Kriston Qualls & Lucy Pierdant Coro",
+        "points": 4.5,
+        "counted": true
+       }
+      ],
+      "counted": true
      }
     ],
     "rank": 6
+   },
+   {
+    "school": "University of California San Diego",
+    "total": 10.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 10.75,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Ian Nakabayashi & Vaughn Ball",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Anthony Nguyen & Samuel Chu",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Jessica Tsai & Olivia Buhler",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Natalie Wieder & Sana Presswala",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 7
+   },
+   {
+    "school": "University of California, Santa Barbara",
+    "total": 8.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 6.25,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Evan Carter & Isabella Le",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Hudson Palmer & Jasmine Wang",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Hayden Fong & William Carmona",
+        "points": 1.25,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Isabella Le & Maya Horton",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 8
    },
    {
     "school": "Saint Mary's College",
@@ -4594,7 +5326,7 @@
       "counted": true
      }
     ],
-    "rank": 7
+    "rank": 9
    },
    {
     "school": "Mt. San Antonio College",
@@ -4617,7 +5349,7 @@
       "counted": true
      }
     ],
-    "rank": 8
+    "rank": 10
    },
    {
     "school": "Clovis Community College",
@@ -4646,7 +5378,7 @@
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 11
    },
    {
     "school": "UC Berkeley",
@@ -4669,7 +5401,7 @@
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 11
    },
    {
     "school": "University of Texas at Tyler",
@@ -4692,7 +5424,30 @@
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 11
+   },
+   {
+    "school": "Mt. San Jacinto College",
+    "total": 2.5,
+    "tiebreak": 0.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Junior",
+        "team": "Christopher Vasquez & Noah Thornton",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 14
    },
    {
     "school": "San Diego Mesa College",
@@ -4715,36 +5470,7 @@
       "counted": true
      }
     ],
-    "rank": 12
-   },
-   {
-    "school": "University of California, Santa Barbara",
-    "total": 2.5,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 2.5,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Junior",
-        "team": "Hayden Fong & William Carmona",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Isabella Le & Maya Horton",
-        "points": 1.25,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 12
+    "rank": 14
    },
    {
     "school": "San Joaquin Delta College",
@@ -4767,7 +5493,7 @@
       "counted": true
      }
     ],
-    "rank": 14
+    "rank": 16
    },
    {
     "school": "University of the Pacific",
@@ -4790,7 +5516,7 @@
       "counted": true
      }
     ],
-    "rank": 14
+    "rank": 16
    },
    {
     "school": "Rio Hondo College",
@@ -4813,7 +5539,7 @@
       "counted": true
      }
     ],
-    "rank": 16
+    "rank": 18
    }
   ],
   "Novice": [
@@ -4915,45 +5641,65 @@
     "rank": 1
    },
    {
-    "school": "Irvine Valley College",
-    "total": 21.0,
+    "school": "San Diego Mesa College",
+    "total": 28.5,
     "tiebreak": 1.0,
-    "tournaments_attended": 1,
+    "tournaments_attended": 2,
     "tournaments": [
      {
-      "tournament": "Crossman - 2026",
-      "points": 21.0,
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 15.25,
       "tiebreak": 5.0,
       "teams": [
        {
         "division": "Novice",
-        "team": "Clarke Harris & Kevin Huang",
-        "points": 11.0,
+        "team": "Ethan Bennett & Ethan Tucker",
+        "points": 7.75,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Nima Rezeai & Sarah Marcos",
+        "team": "Arsenii Kovbasiuk & Jiayu Wang",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Noah Dunbar & Tvisha Bhardwaj",
+        "points": 3.75,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 13.25,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Ethan Bennett & Ethan Tucker",
         "points": 5.0,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Jaylene Arreola & Zayne Quon",
-        "points": 3.0,
+        "team": "Jiayu Wang & Noah Dunbar",
+        "points": 4.5,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Aritri Saha & Safia Danish",
-        "points": 2.0,
+        "team": "Jensen Escobar & Sharada Darbhamulla",
+        "points": 2.5,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Katie Damko & Nour Eltanahy",
-        "points": 2.0,
-        "counted": false
+        "team": "Arsenii Kovbasiuk & Talor Gittin",
+        "points": 1.25,
+        "counted": true
        }
       ],
       "counted": true
@@ -4962,80 +5708,10 @@
     "rank": 2
    },
    {
-    "school": "Diablo Valley College",
-    "total": 18.5,
-    "tiebreak": 1.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "The Bernacchi - 2026",
-      "points": 18.5,
-      "tiebreak": 8.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Ian Flores & Suren Paterson",
-        "points": 10.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Jake Hammer & Mateo Galarce",
-        "points": 7.5,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Wei Yu Lock & Zhuoxin Fu",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 3
-   },
-   {
-    "school": "Chapman University",
-    "total": 17.75,
-    "tiebreak": 1.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 17.75,
-      "tiebreak": 5.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Davin Peng & Marissa Bonsness",
-        "points": 9.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Ava Sweasy & Mariana Fernandez",
-        "points": 5.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Ava Oyung & Grace Pastor",
-        "points": 3.75,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 4
-   },
-   {
     "school": "San Diego State University",
-    "total": 17.25,
+    "total": 28.25,
     "tiebreak": 0.0,
-    "tournaments_attended": 1,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -5080,37 +5756,163 @@
        }
       ],
       "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 11.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Esteban Munoz & Logan Palmer",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Gabe Baluyot & Rex Franus",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Evan Rothman & Leo Aliaga",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Michael Rempel & Prashast Singh",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
      }
     ],
-    "rank": 5
+    "rank": 3
    },
    {
-    "school": "San Diego Mesa College",
-    "total": 15.25,
+    "school": "University of California San Diego",
+    "total": 25.75,
     "tiebreak": 1.0,
     "tournaments_attended": 1,
     "tournaments": [
      {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 15.25,
-      "tiebreak": 5.0,
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 25.75,
+      "tiebreak": 9.0,
       "teams": [
        {
         "division": "Novice",
-        "team": "Ethan Bennett & Ethan Tucker",
+        "team": "Gavin Claprood & Jackson Evans",
+        "points": 9.75,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Brooke Warren & Clarisa Mutia",
         "points": 7.75,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Arsenii Kovbasiuk & Jiayu Wang",
-        "points": 3.75,
+        "team": "Christopher Cappello & Melania Stadnik Djuga",
+        "points": 5.75,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Noah Dunbar & Tvisha Bhardwaj",
-        "points": 3.75,
+        "team": "Isabelle Leber & Levi Chyorny",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Deeya Mulchandani & Oliver Iwanczyk",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 4
+   },
+   {
+    "school": "Irvine Valley College",
+    "total": 21.0,
+    "tiebreak": 1.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Crossman - 2026",
+      "points": 21.0,
+      "tiebreak": 5.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Clarke Harris & Kevin Huang",
+        "points": 11.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Nima Rezeai & Sarah Marcos",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Jaylene Arreola & Zayne Quon",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Aritri Saha & Safia Danish",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Katie Damko & Nour Eltanahy",
+        "points": 2.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 5
+   },
+   {
+    "school": "Diablo Valley College",
+    "total": 18.5,
+    "tiebreak": 1.0,
+    "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "The Bernacchi - 2026",
+      "points": 18.5,
+      "tiebreak": 8.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Ian Flores & Suren Paterson",
+        "points": 10.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Jake Hammer & Mateo Galarce",
+        "points": 7.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Wei Yu Lock & Zhuoxin Fu",
+        "points": 1.0,
         "counted": true
        }
       ],
@@ -5120,10 +5922,45 @@
     "rank": 6
    },
    {
-    "school": "Point Loma Nazarene University",
-    "total": 10.0,
+    "school": "Chapman University",
+    "total": 17.75,
     "tiebreak": 1.0,
     "tournaments_attended": 1,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 17.75,
+      "tiebreak": 5.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Davin Peng & Marissa Bonsness",
+        "points": 9.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Ava Sweasy & Mariana Fernandez",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Ava Oyung & Grace Pastor",
+        "points": 3.75,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 7
+   },
+   {
+    "school": "Point Loma Nazarene University",
+    "total": 12.5,
+    "tiebreak": 1.0,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -5150,9 +5987,72 @@
        }
       ],
       "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Carly Sobel & Erynn Sanchez",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
      }
     ],
-    "rank": 7
+    "rank": 8
+   },
+   {
+    "school": "Los Angeles Valley College",
+    "total": 9.75,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Crossman - 2026",
+      "points": 6.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Mafalda Pinto Cavin & River Good",
+        "points": 5.0,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Daphne Marin & Malaika Shah",
+        "points": 1.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 3.75,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Mafalda Pinto Cavin & River Good",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Daphne Marin & Malaika Shah",
+        "points": 1.25,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 9
    },
    {
     "school": "Rio Hondo College",
@@ -5195,36 +6095,50 @@
       "counted": true
      }
     ],
-    "rank": 8
+    "rank": 10
    },
    {
-    "school": "Los Angeles Valley College",
-    "total": 6.0,
+    "school": "University of California, Santa Barbara",
+    "total": 7.5,
     "tiebreak": 0.0,
-    "tournaments_attended": 1,
+    "tournaments_attended": 2,
     "tournaments": [
      {
-      "tournament": "Crossman - 2026",
-      "points": 6.0,
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 5.0,
       "tiebreak": 0.0,
       "teams": [
        {
         "division": "Novice",
-        "team": "Mafalda Pinto Cavin & River Good",
-        "points": 5.0,
+        "team": "Edilson Mendez & Reva Drewek",
+        "points": 2.5,
         "counted": true
        },
        {
         "division": "Novice",
-        "team": "Daphne Marin & Malaika Shah",
-        "points": 1.0,
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
         "counted": true
        }
       ],
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 11
    },
    {
     "school": "University of California, Los Angeles",
@@ -5247,7 +6161,7 @@
       "counted": true
      }
     ],
-    "rank": 9
+    "rank": 12
    },
    {
     "school": "San Joaquin Delta College",
@@ -5270,7 +6184,7 @@
       "counted": true
      }
     ],
-    "rank": 11
+    "rank": 13
    },
    {
     "school": "Solano Community College",
@@ -5293,7 +6207,7 @@
       "counted": true
      }
     ],
-    "rank": 11
+    "rank": 13
    },
    {
     "school": "UC Davis",
@@ -5322,36 +6236,7 @@
       "counted": true
      }
     ],
-    "rank": 13
-   },
-   {
-    "school": "University of California, Santa Barbara",
-    "total": 5.0,
-    "tiebreak": 0.0,
-    "tournaments_attended": 1,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 5.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Edilson Mendez & Reva Drewek",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 2.5,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 13
+    "rank": 15
    },
    {
     "school": "Northern Arizona University",
@@ -5400,7 +6285,7 @@
       "counted": true
      }
     ],
-    "rank": 15
+    "rank": 16
    },
    {
     "school": "City College of San Francisco",
@@ -5423,7 +6308,7 @@
       "counted": true
      }
     ],
-    "rank": 16
+    "rank": 17
    },
    {
     "school": "Foothill College",
@@ -5452,7 +6337,7 @@
       "counted": true
      }
     ],
-    "rank": 16
+    "rank": 17
    },
    {
     "school": "Cerritos College",
@@ -5481,7 +6366,7 @@
       "counted": true
      }
     ],
-    "rank": 18
+    "rank": 19
    },
    {
     "school": "Concordia University Irvine",
@@ -5504,7 +6389,7 @@
       "counted": true
      }
     ],
-    "rank": 18
+    "rank": 19
    },
    {
     "school": "Santiago Canyon College",
@@ -5527,7 +6412,7 @@
       "counted": true
      }
     ],
-    "rank": 18
+    "rank": 19
    }
   ]
  },
@@ -7601,6 +8486,828 @@
        ],
        "hybrid": false,
        "prelim_record": "0-5",
+       "prelim_points": 0.0,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.0,
+       "place": null,
+       "notes": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tournament": "Sunset Cliffs - 2026",
+   "start_date": "2026-10-23",
+   "end_date": "2026-10-25",
+   "status": "counted",
+   "excluded_reason": null,
+   "notes": "Assumed sanctioned (unconfirmed)",
+   "divisions": [
+    {
+     "division": "Open",
+     "counted": true,
+     "excluded_reason": null,
+     "num_prelims": 4,
+     "num_teams": 22,
+     "num_schools": 7,
+     "field_size": 22,
+     "elim_rounds": [
+      "Quarters",
+      "Semis",
+      "Final"
+     ],
+     "first_counting_round": "Quarters",
+     "teams": [
+      {
+       "team": "Aria Kumar & Jessie Weiser",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 6.0,
+       "elim_detail": [
+        "Quarters same-school walkover +2",
+        "Semis same-school walkover +2",
+        "Final same-school walkover +2"
+       ],
+       "total": 9.75,
+       "place": 1,
+       "notes": []
+      },
+      {
+       "team": "Eliz Karabulut & Jaden Yoon & Lewis Le",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 4.0,
+       "elim_detail": [
+        "Quarters win +2",
+        "Semis win +2"
+       ],
+       "total": 6.5,
+       "place": 2,
+       "notes": []
+      },
+      {
+       "team": "Daniel Boyle & Hudson Winchel",
+       "schools": [
+        "Concordia University Irvine"
+       ],
+       "hybrid": false,
+       "prelim_record": "4-0",
+       "prelim_points": 5.0,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 5.0,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Alex Sur & Sam Rothstein",
+       "schools": [
+        "University of California, Santa Barbara"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters win +2"
+       ],
+       "total": 4.5,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Carter Shea & Rohan Krishna",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters win +2"
+       ],
+       "total": 4.5,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Alexa Alcantar & Katie Bushelman",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Chaeryn Chung & Sam Pirasteh",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Giana Ferrero & Joy Yomogida",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Abhinav Krishna & Shaurya Kadiyala",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Akshar Sinha & Julius Dawoodtabar",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Audrey Fleige & Spencer Simon",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Benjamin Zapf & Jonathan Cook",
+       "schools": [
+        "Concordia University Irvine"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Cassidy Son & Sophia Costa",
+       "schools": [
+        "Concordia University Irvine"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Elliot DiMartino & Riley Tom",
+       "schools": [
+        "Concordia University Irvine"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Jacob Blair & Naman Narla",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Kailey Sabo & Luna Molina",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Samantha Baldus & Trisha Sharma",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Benny Lindall & Lilie Kamakele",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Dani Martinez & James Johnson",
+       "schools": [
+        "Mt. San Jacinto College"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Finley Arreola-Chavez & Noah Nikolai",
+       "schools": [
+        "University of California, Santa Barbara"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Jack Krepps & Zoe Wagner",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Akacia White & Joshua Lewis",
+       "schools": [
+        "San Diego Mesa College"
+       ],
+       "hybrid": false,
+       "prelim_record": "0-4",
+       "prelim_points": 0.0,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.0,
+       "place": null,
+       "notes": []
+      }
+     ]
+    },
+    {
+     "division": "Junior",
+     "counted": true,
+     "excluded_reason": null,
+     "num_prelims": 4,
+     "num_teams": 13,
+     "num_schools": 6,
+     "field_size": 13,
+     "elim_rounds": [
+      "Quarters",
+      "Semis",
+      "Final"
+     ],
+     "first_counting_round": "Quarters",
+     "teams": [
+      {
+       "team": "Hope Lomelino & Lexi simmons",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 6.0,
+       "elim_detail": [
+        "Quarters bye +2",
+        "Semis win +2",
+        "Final same-school walkover +2"
+       ],
+       "total": 9.75,
+       "place": 1,
+       "notes": []
+      },
+      {
+       "team": "Ian Nakabayashi & Vaughn Ball",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "4-0",
+       "prelim_points": 5.0,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters bye +2"
+       ],
+       "total": 7.0,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Elizabeth Vestnys & Malana Moore",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 4.0,
+       "elim_detail": [
+        "Quarters win +2",
+        "Semis win +2"
+       ],
+       "total": 6.5,
+       "place": 2,
+       "notes": []
+      },
+      {
+       "team": "Kriston Qualls & Lucy Pierdant Coro",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters win +2"
+       ],
+       "total": 4.5,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Evan Carter & Isabella Le",
+       "schools": [
+        "University of California, Santa Barbara"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Katherine Higgins & Noah Russell",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Christopher Vasquez & Noah Thornton",
+       "schools": [
+        "Mt. San Jacinto College"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Derek Cevallos & Lindsay Miller",
+       "schools": [
+        "Concordia University Irvine"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Hudson Palmer & Jasmine Wang",
+       "schools": [
+        "University of California, Santa Barbara"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Japheth Russell & Teagen Heise",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Anthony Nguyen & Samuel Chu",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Jessica Tsai & Olivia Buhler",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Natalie Wieder & Sana Presswala",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      }
+     ]
+    },
+    {
+     "division": "Novice",
+     "counted": true,
+     "excluded_reason": null,
+     "num_prelims": 4,
+     "num_teams": 17,
+     "num_schools": 6,
+     "field_size": 17,
+     "elim_rounds": [
+      "Quarters",
+      "Semis",
+      "Final"
+     ],
+     "first_counting_round": "Quarters",
+     "teams": [
+      {
+       "team": "Gavin Claprood & Jackson Evans",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 6.0,
+       "elim_detail": [
+        "Quarters win +2",
+        "Semis win +2",
+        "Final same-school walkover +2"
+       ],
+       "total": 9.75,
+       "place": 1,
+       "notes": []
+      },
+      {
+       "team": "Brooke Warren & Clarisa Mutia",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 4.0,
+       "elim_detail": [
+        "Quarters win +2",
+        "Semis same-school walkover +2"
+       ],
+       "total": 7.75,
+       "place": 2,
+       "notes": []
+      },
+      {
+       "team": "Christopher Cappello & Melania Stadnik Djuga",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters win +2"
+       ],
+       "total": 5.75,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Ethan Bennett & Ethan Tucker",
+       "schools": [
+        "San Diego Mesa College"
+       ],
+       "hybrid": false,
+       "prelim_record": "4-0",
+       "prelim_points": 5.0,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 5.0,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Jiayu Wang & Noah Dunbar",
+       "schools": [
+        "San Diego Mesa College"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 2.0,
+       "elim_detail": [
+        "Quarters win +2"
+       ],
+       "total": 4.5,
+       "place": 3,
+       "notes": []
+      },
+      {
+       "team": "Esteban Munoz & Logan Palmer",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Gabe Baluyot & Rex Franus",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "3-1",
+       "prelim_points": 3.75,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 3.75,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Carly Sobel & Erynn Sanchez",
+       "schools": [
+        "Point Loma Nazarene University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Evan Rothman & Leo Aliaga",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Isabelle Leber & Levi Chyorny",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Jensen Escobar & Sharada Darbhamulla",
+       "schools": [
+        "San Diego Mesa College"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Mafalda Pinto Cavin & River Good",
+       "schools": [
+        "Los Angeles Valley College"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Michail Shatalov & Shivakalyan Rajavaram",
+       "schools": [
+        "University of California, Santa Barbara"
+       ],
+       "hybrid": false,
+       "prelim_record": "2-2",
+       "prelim_points": 2.5,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 2.5,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Arsenii Kovbasiuk & Talor Gittin",
+       "schools": [
+        "San Diego Mesa College"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Daphne Marin & Malaika Shah",
+       "schools": [
+        "Los Angeles Valley College"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Deeya Mulchandani & Oliver Iwanczyk",
+       "schools": [
+        "University of California San Diego"
+       ],
+       "hybrid": false,
+       "prelim_record": "1-3",
+       "prelim_points": 1.25,
+       "elim_points": 0.0,
+       "elim_detail": [],
+       "total": 1.25,
+       "place": null,
+       "notes": []
+      },
+      {
+       "team": "Michael Rempel & Prashast Singh",
+       "schools": [
+        "San Diego State University"
+       ],
+       "hybrid": false,
+       "prelim_record": "0-4",
        "prelim_points": 0.0,
        "elim_points": 0.0,
        "elim_detail": [],
