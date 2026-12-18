@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT))
 
 from npda.engine import (  # noqa: E402
     DEFAULT_SETTINGS, Config, apply_floor, best_n_sum, compute, first_counting_round,
-    prelim_points, read_csv, round_counts, score_division,
+    prelim_points, read_csv, round_counts, score_division, team_key,
 )
 
 D = Decimal
@@ -140,6 +140,22 @@ def test_elim_bye_and_same_school_walkover_earn_two():
     t = res["teams"][("A0", "B0")]
     assert t.elim_points == D(4)
     assert t.place == 1
+
+
+def test_prelim_forfeit_rows():
+    rows = _small_division(4, n_teams=8, n_schools=4)
+    # Turn A1/B1's R1 debate into a forfeit by A1/B1: the opponent keeps the win.
+    r1 = next(r for r in rows if r["round"] == "R1" and "A1 & B1" in (r["aff_debaters"], r["neg_debaters"]))
+    opp = r1["neg_debaters"] if r1["aff_debaters"] == "A1 & B1" else r1["aff_debaters"]
+    r1.update(status="FORFEIT", winner=opp)
+    res = score_division(rows, _cfg(), "X", "Open")
+    loser, winner = res["teams"][("A1", "B1")], res["teams"][team_key(opp, {})]
+    assert res["warnings"] == []
+    assert loser.debated == 3 and winner.debated == 3
+    assert winner.present == 4 and loser.present == 3
+    assert any("R1 forfeit" in n for n in loser.notes)
+    res2 = score_division(rows, _cfg(forfeit="exclude"), "X", "Open")
+    assert res2["teams"][("A1", "B1")].losses == res["teams"][("A1", "B1")].losses - 1
 
 
 # ---- whole-season smoke test on the real data ---------------------------------

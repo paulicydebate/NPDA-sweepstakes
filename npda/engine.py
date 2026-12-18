@@ -229,6 +229,21 @@ def score_division(rows: list[dict], cfg: Config, tournament: str, division: str
                     t.l_losses += 1
             if win not in (a.key, b.key):
                 warnings.append(f"{r['round']}: winner '{r['winner']}' matches neither team")
+        elif st == "FORFEIT" and b is not None:
+            # No debate took place. The team that showed up keeps the win (as the tournament
+            # records it); the forfeiting team takes a loss or is left out, per the `forfeit`
+            # setting. Neither side counts as having debated the round (III.M).
+            if win not in (a.key, b.key):
+                warnings.append(f"{r['round']}: forfeit winner '{r['winner']}' matches neither team")
+                continue
+            w, l = (a, b) if a.key == win else (b, a)
+            w.present += 1
+            w.wins += 1
+            w.l_wins += 1
+            l.l_losses += 1
+            if s["forfeit"] == "loss":
+                l.losses += 1
+            l.notes.append(f"{r['round']} forfeit ({'counted as a loss' if s['forfeit'] == 'loss' else 'excluded'})")
         else:
             warnings.append(f"{r['round']}: status {st} not scored")
 
@@ -294,7 +309,7 @@ def score_division(rows: list[dict], cfg: Config, tournament: str, division: str
                 wk = team_key(r["winner"], merges)
                 winners = [t for t in (a, b) if t and t.key == wk]
             for w in winners:
-                kind = {"BYE": "bye", "WALKOVER": "same-school walkover"}.get(st, "win")
+                kind = {"BYE": "bye", "WALKOVER": "same-school walkover", "FORFEIT": "forfeit win"}.get(st, "win")
                 if n in counting:
                     w.elim_points += ewp
                     w.elim_detail.append(f"{n} {kind} +{ewp}")
