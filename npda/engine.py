@@ -392,9 +392,16 @@ def parse_date(s: str) -> date | None:
     return date.fromisoformat(s) if s else None
 
 
-def school_ineligible(cfg: Config, school: str, start: date | None) -> str | None:
+def school_ineligible(cfg: Config, school: str, start: date | None, tournament: str = "") -> str | None:
+    """A row in config/ineligible_schools.csv applies to one tournament if its `tournament`
+    column is filled in, otherwise to every tournament starting within its date range."""
     for r in cfg.ineligible:
         if r["school"].strip() != school:
+            continue
+        only = (r.get("tournament") or "").strip()
+        if only:
+            if only == tournament:
+                return r.get("reason") or "ineligible"
             continue
         a, b = parse_date(r.get("start_date", "")), parse_date(r.get("end_date", ""))
         if start is None or ((a is None or start >= a) and (b is None or start <= b)):
@@ -438,7 +445,7 @@ def compute(matchups: list[dict], cfg: Config, season: str) -> dict:
             winners_schools = set()
             for t in sorted(res["teams"].values(), key=lambda t: (-t.total, -(t.prelim_pts + t.elim_points), team_label(t.key))):
                 per_school = share if len(t.schools) > 1 else Decimal(1)
-                ineligible = {sc: school_ineligible(cfg, sc, start) for sc in t.schools}
+                ineligible = {sc: school_ineligible(cfg, sc, start, tn) for sc in t.schools}
                 if counted:
                     for sc in t.schools:
                         if ineligible[sc]:
@@ -460,7 +467,7 @@ def compute(matchups: list[dict], cfg: Config, season: str) -> dict:
                 })
             if counted:
                 for sc in winners_schools:
-                    if not school_ineligible(cfg, sc, start):
+                    if not school_ineligible(cfg, sc, start, tn):
                         division_wins[div][sc] += 1
             divs_out.append({
                 "division": div,

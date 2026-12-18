@@ -20,6 +20,7 @@ Secretary rules otherwise.
 | 12 | Name merges | `JJ Somsuk` = `Jj Somsuk`; `Acacia Lujan` = `Acacia Lujon` | - |
 | 13 | Nationals | Not part of season sweepstakes (separate award) | II, X |
 | 14 | Sanctioned tournaments | All 9 assumed sanctioned for now; each has an on/off switch | V |
+| 17 | UC Santa Barbara at PSCFA Fall Champs 2026 (all Open teams forfeited every prelim) | Disqualified: no points from that tournament; opponents keep their forfeit wins (decided 2026-12-18) | - |
 | 15 | Training documentation and clearance sanctions | Admin-editable list of ineligible schools and dates, empty by default | I.C, VIII.C.4 |
 
 ## Where each decision lives
@@ -34,7 +35,7 @@ Secretary rules otherwise.
 | 10 | `config/adjustments.csv` (delete those rows once the final is posted and the data is refreshed) |
 | 12 | `config/name_merges.csv` |
 | 14 | `config/tournaments.csv` (`sanctioned` column) |
-| 15 | `config/ineligible_schools.csv` |
+| 15, 17 | `config/ineligible_schools.csv` |
 
 ## Not covered by a decision yet
 

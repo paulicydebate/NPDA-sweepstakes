@@ -56,7 +56,7 @@ Things an admin edits by hand, all in `config/`:
 | File | Purpose |
 |---|---|
 | `tournaments.csv` | Every tournament in the season, its dates, and whether it is **sanctioned** (`yes`/`no`). Tournaments in the data but missing here earn no points. |
-| `ineligible_schools.csv` | Schools that cannot receive points (I.C training documentation, VIII.C.4 sanctions), with optional date ranges. |
+| `ineligible_schools.csv` | Schools that cannot receive points (I.C training documentation, VIII.C.4 sanctions, disqualifications): either for one named tournament, or for every tournament in a date range. |
 | `name_merges.csv` | Debater name spellings that are the same person. |
 | `school_merges.csv` | School name spellings that are the same school. |
 | `forfeits.csv` | Prelim forfeits missing from the results data. |

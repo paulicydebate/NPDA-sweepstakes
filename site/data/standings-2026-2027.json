@@ -1419,215 +1419,6 @@
     "rank": 7
    },
    {
-    "school": "University of California, Santa Barbara",
-    "total": 60.75,
-    "tiebreak": 16.0,
-    "tournaments_attended": 4,
-    "tournaments": [
-     {
-      "tournament": "Grossmont Griffin - 2026",
-      "points": 28.25,
-      "tiebreak": 15.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 9.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 9.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Jaden Nakamura & Roman Galardi",
-        "points": 6.5,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 3.75,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Jasmine Wang & Ryan Panzer",
-        "points": 2.5,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Edilson Mendez & Reva Drewek",
-        "points": 2.5,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 2.5,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Hayden Fong & William Carmona",
-        "points": 1.25,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Isabella Le & Maya Horton",
-        "points": 1.25,
-        "counted": false
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "Crossman - 2026",
-      "points": 15.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 7.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 3.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 3.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Hudson Palmer & Jaden Nakamura",
-        "points": 2.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Hayden Fong & William Carmona",
-        "points": 1.0,
-        "counted": false
-       },
-       {
-        "division": "Open",
-        "team": "Bellaluna Nahab & Keyo Vue",
-        "points": 1.0,
-        "counted": false
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "Sunset Cliffs - 2026",
-      "points": 13.25,
-      "tiebreak": 1.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 4.5,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Evan Carter & Isabella Le",
-        "points": 3.75,
-        "counted": true
-       },
-       {
-        "division": "Junior",
-        "team": "Hudson Palmer & Jasmine Wang",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 2.5,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 1.25,
-        "counted": false
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "PSCFA Fall Champs - 2026",
-      "points": 4.25,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Hudson Palmer & Jaden Nakamura",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Mira Langin & Roman Galardi",
-        "points": 1.0,
-        "counted": false
-       },
-       {
-        "division": "Junior",
-        "team": "Isabella Le & Maya Horton",
-        "points": 1.0,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Edilson Mendez & Javier Martinez",
-        "points": 1.0,
-        "counted": false
-       },
-       {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 1.0,
-        "counted": false
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 8
-   },
-   {
     "school": "UC Berkeley",
     "total": 60.5,
     "tiebreak": 16.0,
@@ -1784,7 +1575,7 @@
       "counted": false
      }
     ],
-    "rank": 9
+    "rank": 8
    },
    {
     "school": "San Diego State University",
@@ -1997,6 +1788,159 @@
         "division": "Novice",
         "team": "Michael Rempel & Prashast Singh",
         "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 9
+   },
+   {
+    "school": "University of California, Santa Barbara",
+    "total": 56.5,
+    "tiebreak": 16.0,
+    "tournaments_attended": 3,
+    "tournaments": [
+     {
+      "tournament": "Grossmont Griffin - 2026",
+      "points": 28.25,
+      "tiebreak": 15.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 9.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Ethan Lee & Katie Daniher",
+        "points": 9.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jaden Nakamura & Roman Galardi",
+        "points": 6.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Jasmine Wang & Ryan Panzer",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Edilson Mendez & Reva Drewek",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Novice",
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Hayden Fong & William Carmona",
+        "points": 1.25,
+        "counted": false
+       },
+       {
+        "division": "Junior",
+        "team": "Isabella Le & Maya Horton",
+        "points": 1.25,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Crossman - 2026",
+      "points": 15.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 7.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Ethan Lee & Katie Daniher",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 3.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Hudson Palmer & Jaden Nakamura",
+        "points": 2.0,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Hayden Fong & William Carmona",
+        "points": 1.0,
+        "counted": false
+       },
+       {
+        "division": "Open",
+        "team": "Bellaluna Nahab & Keyo Vue",
+        "points": 1.0,
+        "counted": false
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "Sunset Cliffs - 2026",
+      "points": 13.25,
+      "tiebreak": 1.0,
+      "teams": [
+       {
+        "division": "Open",
+        "team": "Alex Sur & Sam Rothstein",
+        "points": 4.5,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Evan Carter & Isabella Le",
+        "points": 3.75,
+        "counted": true
+       },
+       {
+        "division": "Junior",
+        "team": "Hudson Palmer & Jasmine Wang",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Novice",
+        "team": "Michail Shatalov & Shivakalyan Rajavaram",
+        "points": 2.5,
+        "counted": true
+       },
+       {
+        "division": "Open",
+        "team": "Finley Arreola-Chavez & Noah Nikolai",
+        "points": 1.25,
         "counted": false
        }
       ],
@@ -4761,9 +4705,9 @@
    },
    {
     "school": "University of California, Santa Barbara",
-    "total": 53.25,
+    "total": 49.0,
     "tiebreak": 1.0,
-    "tournaments_attended": 4,
+    "tournaments_attended": 3,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -4863,44 +4807,6 @@
         "team": "Finley Arreola-Chavez & Noah Nikolai",
         "points": 1.25,
         "counted": true
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "PSCFA Fall Champs - 2026",
-      "points": 4.25,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Open",
-        "team": "Alex Sur & Sam Rothstein",
-        "points": 1.25,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Ethan Lee & Katie Daniher",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Finley Arreola-Chavez & Noah Nikolai",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Hudson Palmer & Jaden Nakamura",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Open",
-        "team": "Mira Langin & Roman Galardi",
-        "points": 1.0,
-        "counted": false
        }
       ],
       "counted": true
@@ -6953,9 +6859,9 @@
    },
    {
     "school": "University of California, Santa Barbara",
-    "total": 9.75,
+    "total": 8.75,
     "tiebreak": 0.0,
-    "tournaments_attended": 3,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Sunset Cliffs - 2026",
@@ -6992,20 +6898,6 @@
         "division": "Junior",
         "team": "Isabella Le & Maya Horton",
         "points": 1.25,
-        "counted": true
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "PSCFA Fall Champs - 2026",
-      "points": 1.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Junior",
-        "team": "Isabella Le & Maya Horton",
-        "points": 1.0,
         "counted": true
        }
       ],
@@ -8121,10 +8013,47 @@
     "rank": 10
    },
    {
-    "school": "University of California, Santa Barbara",
-    "total": 9.5,
+    "school": "University of California, Los Angeles",
+    "total": 8.5,
     "tiebreak": 0.0,
-    "tournaments_attended": 3,
+    "tournaments_attended": 2,
+    "tournaments": [
+     {
+      "tournament": "Crossman - 2026",
+      "points": 6.0,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Marlie Wei-Tenn & Mocanh Nguyen",
+        "points": 6.0,
+        "counted": true
+       }
+      ],
+      "counted": true
+     },
+     {
+      "tournament": "PSCFA Fall Champs - 2026",
+      "points": 2.5,
+      "tiebreak": 0.0,
+      "teams": [
+       {
+        "division": "Novice",
+        "team": "Marlie Wei-Tenn & Mocanh Nguyen",
+        "points": 2.5,
+        "counted": true
+       }
+      ],
+      "counted": true
+     }
+    ],
+    "rank": 11
+   },
+   {
+    "school": "University of California, Santa Barbara",
+    "total": 7.5,
+    "tiebreak": 0.0,
+    "tournaments_attended": 2,
     "tournaments": [
      {
       "tournament": "Grossmont Griffin - 2026",
@@ -8154,63 +8083,6 @@
        {
         "division": "Novice",
         "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 2.5,
-        "counted": true
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "PSCFA Fall Champs - 2026",
-      "points": 2.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Edilson Mendez & Javier Martinez",
-        "points": 1.0,
-        "counted": true
-       },
-       {
-        "division": "Novice",
-        "team": "Michail Shatalov & Shivakalyan Rajavaram",
-        "points": 1.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     }
-    ],
-    "rank": 11
-   },
-   {
-    "school": "University of California, Los Angeles",
-    "total": 8.5,
-    "tiebreak": 0.0,
-    "tournaments_attended": 2,
-    "tournaments": [
-     {
-      "tournament": "Crossman - 2026",
-      "points": 6.0,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Marlie Wei-Tenn & Mocanh Nguyen",
-        "points": 6.0,
-        "counted": true
-       }
-      ],
-      "counted": true
-     },
-     {
-      "tournament": "PSCFA Fall Champs - 2026",
-      "points": 2.5,
-      "tiebreak": 0.0,
-      "teams": [
-       {
-        "division": "Novice",
-        "team": "Marlie Wei-Tenn & Mocanh Nguyen",
         "points": 2.5,
         "counted": true
        }
@@ -14947,7 +14819,8 @@
        "notes": [
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15064,7 +14937,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15083,7 +14957,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15102,7 +14977,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15121,7 +14997,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       }
      ]
@@ -15474,7 +15351,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15936,7 +15814,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       },
       {
@@ -15955,7 +15834,8 @@
         "R1 forfeit (counted as a loss)",
         "R2 forfeit (counted as a loss)",
         "R3 forfeit (counted as a loss)",
-        "R4 forfeit (counted as a loss)"
+        "R4 forfeit (counted as a loss)",
+        "University of California, Santa Barbara: Disqualified at PSCFA Fall Champs 2026 (all five Open teams forfeited every prelim); no NPDA points from this tournament"
        ]
       }
      ]

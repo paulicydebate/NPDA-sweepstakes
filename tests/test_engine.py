@@ -158,6 +158,15 @@ def test_prelim_forfeit_rows():
     assert res2["teams"][("A1", "B1")].losses == res["teams"][("A1", "B1")].losses - 1
 
 
+def test_ineligible_school_for_one_tournament():
+    from npda.engine import school_ineligible
+    cfg = _cfg()
+    cfg.ineligible = [{"school": "S", "tournament": "T1", "start_date": "", "end_date": "", "reason": "DQ"}]
+    assert school_ineligible(cfg, "S", None, "T1") == "DQ"
+    assert school_ineligible(cfg, "S", None, "T2") is None
+    assert school_ineligible(cfg, "Other", None, "T1") is None
+
+
 # ---- whole-season smoke test on the real data ---------------------------------
 
 def test_real_season_builds_without_warnings():
@@ -165,6 +174,8 @@ def test_real_season_builds_without_warnings():
     m = read_csv(ROOT / "data" / "2026-2027" / "matchups.csv")
     res = compute(m, cfg, "2026-2027")
     assert res["warnings"] == []
+    ucsb = next(r for r in res["standings"]["overall"] if r["school"] == "University of California, Santa Barbara")
+    assert all(t["tournament"] != "PSCFA Fall Champs - 2026" for t in ucsb["tournaments"])
     ggo = next(t for t in res["tournaments"] if t["tournament"] == "GGO - 2026")
     assert all(not d["counted"] for d in ggo["divisions"])
     for st in res["standings"]["overall"]:
