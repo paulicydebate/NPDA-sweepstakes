@@ -15,7 +15,7 @@ Secretary rules otherwise.
 | 7 | Griffin Bronze/Gold format | Bronze and Gold are elim rounds and §L applies normally; all Gold winners tie for 1st for tiebreaks | III.L, III.D |
 | 8 | Paul Winters Open forfeits (3 rounds) | Count as prelim losses | (silent) |
 | 9 | GGO (3 prelims) | Excluded: both divisions earn 0 points | III.J |
-| 10 | Bernacchi Novice final (not posted) | Both finalists are DVC, so it's a same-school final: DVC gets 2 points; champion unknown | III.G |
+| 10 | Bernacchi Novice final (not posted on FTN) | A Diablo Valley College closeout: Ian Flores & Suren Paterson are champion and get the 2 points for the final; Mateo Galarce & Jake Hammer are finalist (Paul, 2026-12-18) | III.G |
 | 11 | 3-person and 1-person (maverick) teams | Count as teams | V.D.2 |
 | 12 | Name merges | `JJ Somsuk` = `Jj Somsuk`; `Acacia Lujan` = `Acacia Lujon` | - |
 | 13 | Nationals | Not part of season sweepstakes (separate award) | II, X |
@@ -32,7 +32,7 @@ Secretary rules otherwise.
 | 6 | `config/settings.json` (`hybrid_share`); hybrids are detected from a `School A / School B` school field |
 | 8 | `config/forfeits.csv` (and `forfeit` in settings) |
 | 9 | applied automatically by the III.J check (`min_prelims` etc. in settings) |
-| 10 | `config/adjustments.csv` (delete those rows once the final is posted and the data is refreshed) |
+| 10 | `config/adjustments.csv` |
 | 12 | `config/name_merges.csv` |
 | 14 | `config/tournaments.csv` (`sanctioned` column) |
 | 15, 17 | `config/ineligible_schools.csv` |
@@ -40,4 +40,3 @@ Secretary rules otherwise.
 ## Not covered by a decision yet
 
 - Place credit at Griffin for losers of the parallel Gold debates: currently 2nd place (3 tiebreak points each). Bronze-round losers get no place.
-- Bernacchi Novice: both DVC finalists are shown as "finalist (winner not posted)" and each carries half of 1st + 2nd place tiebreak points (4 each). DVC is counted as having won the tournament for the Novice tiebreak, since either result is a DVC win.

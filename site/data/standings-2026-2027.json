@@ -1289,13 +1289,13 @@
        {
         "division": "Novice",
         "team": "Ian Flores & Suren Paterson",
-        "points": 10.0,
+        "points": 11.0,
         "counted": true
        },
        {
         "division": "Novice",
         "team": "Jake Hammer & Mateo Galarce",
-        "points": 7.5,
+        "points": 6.5,
         "counted": true
        },
        {
@@ -3004,13 +3004,13 @@
    {
     "school": "San Joaquin Delta College",
     "total": 17.25,
-    "tiebreak": 3.0,
+    "tiebreak": 1.0,
     "tournaments_attended": 4,
     "tournaments": [
      {
       "tournament": "The Bernacchi - 2026",
       "points": 9.25,
-      "tiebreak": 3.0,
+      "tiebreak": 1.0,
       "teams": [
        {
         "division": "Novice",
@@ -3509,13 +3509,13 @@
    {
     "school": "Solano Community College",
     "total": 5.75,
-    "tiebreak": 3.0,
+    "tiebreak": 1.0,
     "tournaments_attended": 1,
     "tournaments": [
      {
       "tournament": "The Bernacchi - 2026",
       "points": 5.75,
-      "tiebreak": 3.0,
+      "tiebreak": 1.0,
       "teams": [
        {
         "division": "Novice",
@@ -7893,13 +7893,13 @@
        {
         "division": "Novice",
         "team": "Ian Flores & Suren Paterson",
-        "points": 10.0,
+        "points": 11.0,
         "counted": true
        },
        {
         "division": "Novice",
         "team": "Jake Hammer & Mateo Galarce",
-        "points": 7.5,
+        "points": 6.5,
         "counted": true
        },
        {
@@ -8101,7 +8101,7 @@
      {
       "tournament": "The Bernacchi - 2026",
       "points": 5.75,
-      "tiebreak": 3.0,
+      "tiebreak": 1.0,
       "teams": [
        {
         "division": "Novice",
@@ -8124,7 +8124,7 @@
      {
       "tournament": "The Bernacchi - 2026",
       "points": 5.75,
-      "tiebreak": 3.0,
+      "tiebreak": 1.0,
       "teams": [
        {
         "division": "Novice",
@@ -13855,16 +13855,16 @@
        "hybrid": false,
        "prelim_record": "4-0",
        "prelim_points": 5.0,
-       "elim_points": 5.0,
+       "elim_points": 6.0,
        "elim_detail": [
         "Quarters bye +2",
         "Semis win +2",
-        "adjustment +1"
+        "adjustment +2"
        ],
-       "total": 10.0,
-       "place": "shared_final",
+       "total": 11.0,
+       "place": 1,
        "notes": [
-        "Final not posted; both finalists are Diablo Valley College, so DVC gets 2 points for the final (III.G), split 1 + 1"
+        "Final was a Diablo Valley College closeout (not posted on FTN); Flores & Paterson declared champion, 2 points for the final (III.G), per Paul 2026-12-18"
        ]
       },
       {
@@ -13875,16 +13875,15 @@
        "hybrid": false,
        "prelim_record": "2-2",
        "prelim_points": 2.5,
-       "elim_points": 5.0,
+       "elim_points": 4.0,
        "elim_detail": [
         "Quarters win +2",
-        "Semis win +2",
-        "adjustment +1"
+        "Semis win +2"
        ],
-       "total": 7.5,
-       "place": "shared_final",
+       "total": 6.5,
+       "place": 2,
        "notes": [
-        "Final not posted; both finalists are Diablo Valley College, so DVC gets 2 points for the final (III.G), split 1 + 1"
+        "Final was a Diablo Valley College closeout (not posted on FTN); finalist, per Paul 2026-12-18"
        ]
       },
       {
@@ -13900,7 +13899,7 @@
         "Quarters bye +2"
        ],
        "total": 5.75,
-       "place": 2,
+       "place": 3,
        "notes": []
       },
       {
@@ -13916,7 +13915,7 @@
         "Quarters bye +2"
        ],
        "total": 5.75,
-       "place": 2,
+       "place": 3,
        "notes": []
       },
       {

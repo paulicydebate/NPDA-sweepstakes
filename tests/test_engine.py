@@ -167,6 +167,17 @@ def test_ineligible_school_for_one_tournament():
     assert school_ineligible(cfg, "Other", None, "T1") is None
 
 
+def test_places_when_final_not_posted():
+    rows = _small_division(4, n_teams=8, n_schools=4)
+    rows += [
+        _row("X", "Open", "Semis", 104, "elim", "A0 & B0", "School 0", "A1 & B1", "School 1", "A0 & B0"),
+        _row("X", "Open", "Semis", 104, "elim", "A2 & B2", "School 2", "A3 & B3", "School 3", "A2 & B2"),
+    ]
+    teams = score_division(rows, _cfg(), "X", "Open")["teams"]
+    assert teams[("A1", "B1")].place == 3 and teams[("A3", "B3")].place == 3
+    assert teams[("A0", "B0")].place is None and teams[("A2", "B2")].place is None
+
+
 # ---- whole-season smoke test on the real data ---------------------------------
 
 def test_real_season_builds_without_warnings():

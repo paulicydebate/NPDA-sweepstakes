@@ -317,9 +317,21 @@ def score_division(rows: list[dict], cfg: Config, tournament: str, division: str
                     w.elim_detail.append(f"{n} {kind} (round below III.L threshold, 0)")
 
     # ---- places (III.D tie-breakers) -------------------------------------
-    if round_names:
-        last = round_names[-1]
-        final_rows = [r for r in by_round[last] if r["status"] != "BYE"]
+    # 1st/2nd come only from a round named "Final" (several Final debates = a festival
+    # format, whose winners tie for 1st). Semifinal losers are 3rd when there is a single
+    # final, or when the posted results stop at semis (final not posted).
+    def semis_losers_third():
+        for r in by_round.get("Semis", []):
+            if r["status"] == "BYE" or not r["neg_debaters"]:
+                continue
+            wk = team_key(r["winner"], merges)
+            for raw, sc in ((r["aff_debaters"], r["aff_school"]), (r["neg_debaters"], r["neg_school"])):
+                t = get(raw, sc)
+                if t.key != wk and t.place is None:
+                    t.place = 3
+
+    if "Final" in by_round:
+        final_rows = [r for r in by_round["Final"] if r["status"] != "BYE"]
         for r in final_rows:
             a = get(r["aff_debaters"], r["aff_school"])
             b = get(r["neg_debaters"], r["neg_school"]) if r["neg_debaters"] else None
@@ -331,15 +343,10 @@ def score_division(rows: list[dict], cfg: Config, tournament: str, division: str
                     t.place = 1
                 elif t.place is None:
                     t.place = 2
-        if len(final_rows) == 1 and len(round_names) > 1 and round_names[-2] == "Semis":
-            for r in by_round["Semis"]:
-                if r["status"] == "BYE" or not r["neg_debaters"]:
-                    continue
-                wk = team_key(r["winner"], merges)
-                for raw, sc in ((r["aff_debaters"], r["aff_school"]), (r["neg_debaters"], r["neg_school"])):
-                    t = get(raw, sc)
-                    if t.key != wk and t.place is None:
-                        t.place = 3
+        if len(final_rows) == 1:
+            semis_losers_third()
+    elif round_names and round_names[-1] == "Semis":
+        semis_losers_third()
 
     # ---- manual adjustments ----------------------------------------------
     for adj in cfg.adjustments:
